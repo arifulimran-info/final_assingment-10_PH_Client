@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-linen text-ink font-sans antialiased; }
+h1, h2, h3, h4 { @apply font-display tracking-tight; }
+:focus-visible { outline: 2px solid #F0A500; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-menu px-5 py-2.5 text-sm font-semibold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60; }
+  .btn-primary { @apply btn bg-pine-800 text-white hover:bg-pine-700; }
+  .btn-accent { @apply btn bg-turmeric-500 text-ink hover:bg-turmeric-300; }
+  .btn-outline { @apply btn border border-pine-800 text-pine-800 hover:bg-pine-50; }
+  .btn-ghost { @apply btn text-pine-800 hover:bg-mist; }
+  .btn-danger { @apply btn bg-chili-500 text-white hover:bg-chili-600; }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .card { @apply rounded-menu border border-mist bg-white shadow-[0_1px_0_rgba(14,59,46,0.06)]; }
+  .input { @apply w-full rounded-menu border border-pine-200 bg-white px-3 py-2.5 text-sm text-ink placeholder:text-ink/40 focus:border-pine-600 focus:outline-none focus:ring-2 focus:ring-turmeric-300; }
+  .label { @apply mb-1.5 block text-sm font-medium text-ink; }
+  .field-error { @apply mt-1 text-xs text-chili-600; }
+  .badge { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+  .th { @apply whitespace-nowrap px-4 py-3 text-left text-xs font-semibold text-pine-700 bg-pine-50; }
+  .td { @apply px-4 py-3 text-sm align-middle; }
+  /* menu-card price row: name ........ price */
+  .leader { @apply flex items-baseline gap-2; }
+  .leader::after { content: ""; order: 1; flex: 1; border-bottom: 2px dotted #A9CDBB; transform: translateY(-3px); }
+  .leader > :first-child { order: 0; }
+  .leader > :last-child { order: 2; }
+}
+
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+.skeleton { position: relative; overflow: hidden; background: #E6EBE5; border-radius: 6px; }
+.skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent); animation: shimmer 1.4s infinite; }
