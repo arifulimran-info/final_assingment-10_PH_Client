@@ -2,8 +2,15 @@
 
 CaterPro connects customers with verified catering businesses. Customers browse fixed-price catering packages, request their event date, track progress, and pay the full amount only after the catering service has been completed.
 
-**Live URL:** https://your-caterpro-client.vercel.app  
-**Server repository:** https://github.com/your-username/caterpro-server
+Live Client Link: https://clientfinalassingment10.vercel.app
+Live Server Link: https://serverfristfinalassingment10.vercel.app
+Repo Client Link: https://github.com/arifulimran-info/final_assingment-10_PH_Client
+Repo Server Link: https://github.com/arifulimran-info/frist-final-assingment-10-PH-server
+
+Admin Email: admin@email.com
+Admin Password: Aa123456789
+Manager Email: manager@email.com
+Manager Password: Aa123456789
 
 ## Purpose
 Replace scattered phone calls and chats with one organised platform for discovering caterers, comparing packages and menus, booking events, managing event progress and paying securely after service.
